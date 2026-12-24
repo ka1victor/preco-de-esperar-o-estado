@@ -42,7 +42,8 @@ conta feita de 1,25 a 2,5 vezes o teto, faltam 23%. Essa última subestima o bur
 renúncia nessa faixa, e o artigo não a traz.
 
 **O efeito da EC 136/2025.** De janeiro a setembro de 2026, a renúncia foi 0,84 vez a de 2024 e 2025, com
-intervalo de 95% de 0,72 a 0,98.
+intervalo de 95% de 0,72 a 0,98. Antes de olhar os pagamentos de 2026, previmos um aumento de pelo menos 15%.
+A previsão falhou.
 
 ## O que não dá para refazer aqui
 
